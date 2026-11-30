@@ -1,6 +1,36 @@
 {
-  "lastUpdated": "2026-11-30T13:10:34.674Z",
+  "lastUpdated": "2026-11-30T15:02:05.681Z",
   "articles": [
+    {
+      "id": "nintendoeverything-com-pokemon-releases-special-30th-anniversary-music-video-",
+      "title": "Pokemon releases special 30th anniversary music video",
+      "link": "https://nintendoeverything.com/pokemon-releases-special-30th-anniversary-music-video/",
+      "pubDate": "2026-11-30T14:15:35.000Z",
+      "snippet": "The Pokemon Company just released its special music video which celebrates the franchise’s 30th anniversary. The video has the theme “Onward with Pokemon.” It was animated by Madhouse while Official…",
+      "source": "Nintendo",
+      "category": "games-anime",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Pokemon-30th-anniversary-music-video.jpg"
+    },
+    {
+      "id": "nintendoeverything-com-little-re-collector-coming-to-nintendo-switch-",
+      "title": "Little Re-collector coming to Nintendo Switch",
+      "link": "https://nintendoeverything.com/little-re-collector-coming-to-nintendo-switch/",
+      "pubDate": "2026-11-30T13:53:28.000Z",
+      "snippet": "Little Re-collector will be made available on Nintendo Switch down the road, Unico confirmed today. Launch timing will be provided in the future. Little Re-collector is a side-scrolling action…",
+      "source": "Nintendo",
+      "category": "games-anime",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Little-Re-collector.jpg"
+    },
+    {
+      "id": "nintendoeverything-com-ratatan-announces-1-3-0-update-over-200000-copies-sold-an",
+      "title": "Ratatan announces 1.3.0 update, over 200,000 copies sold, and Nintendo Switch 1 version back in development after being cancelled",
+      "link": "https://nintendoeverything.com/ratatan-announces-1-3-0-update-over-200000-copies-sold-and-nintendo-switch-1-version-back-in-development-after-being-cancelled/",
+      "pubDate": "2026-11-30T12:40:25.000Z",
+      "snippet": "A bunch of news about Ratatan was shared today, which covers a new 1.3.0 update, a sales milestone, and the news that the original Nintendo Switch 1 version is back in development. The new update…",
+      "source": "Nintendo",
+      "category": "games-anime",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Ratatan-Switch-1-version.jpg"
+    },
     {
       "id": "nintendoeverything-com-nintendo-switch-eshop-latest-sales-lowest-prices-ever-for",
       "title": "Nintendo Switch eShop latest sales: lowest prices ever for Class of Heroes, Swords and Soldiers 2, more",
@@ -40,16 +70,6 @@
       "source": "Nintendo",
       "category": "games-anime",
       "image": "https://nintendoeverything.com/wp-content/uploads/Fatal-Fury-City-of-the-Wolves-Reina-DLC-release-date-Season-4.jpg"
-    },
-    {
-      "id": "nintendoeverything-com-powerwash-simulator-2-getting-barbie-pack-dlc-",
-      "title": "PowerWash Simulator 2 getting Barbie Pack DLC [update: delayed on Nintendo Switch 2]",
-      "link": "https://nintendoeverything.com/powerwash-simulator-2-getting-barbie-pack-dlc/",
-      "pubDate": "2026-11-29T13:00:36.000Z",
-      "snippet": "September 15: FuturLab today detailed the latest round of DLC for PowerWash Simulator 2, which is bringing Barbie to the game. Expect to see it in late 2026. The DLC invites players into the world of…",
-      "source": "Nintendo",
-      "category": "games-anime",
-      "image": "https://nintendoeverything.com/wp-content/uploads/PowerWash-Simulator-2-Barbie-DLC.webp"
     },
     {
       "id": "www-dexerto-com-anime-pokemon-manga-writer-reveals-he-also-wrote-christian-manga",
@@ -480,26 +500,6 @@
       "source": "Dexerto",
       "category": "tcg",
       "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/18/pokebonk-megabonk-pokemon.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-tcg-veteran-says-he-was-banned-for-life-after-ca",
-      "title": "Pokemon TCG veteran says he was banned for life after calling out judge",
-      "link": "https://www.dexerto.com/pokemon/pokemon-tcg-veteran-says-he-was-banned-for-life-after-calling-out-judge-3419510/",
-      "pubDate": "2026-10-16T20:09:37.000Z",
-      "snippet": "Pokemon TCG veteran iCaterpie says he was permanently banned after publicly accusing a judge of unfair treatment at the World Championships.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/16/ash-ketchum-defeated.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-gets-giant-snorlax-and-bewear-body-pillows-desig",
-      "title": "Pokemon gets giant Snorlax and Bewear body pillows designed by a sleep therapist",
-      "link": "https://www.dexerto.com/pokemon/pokemon-gets-giant-snorlax-and-bewear-body-pillows-designed-by-a-sleep-therapist-3419380/",
-      "pubDate": "2026-10-16T15:27:08.000Z",
-      "snippet": "Pokemon is releasing Snorlax and Bewear body pillows designed by a sleep expert, allowing Trainers to get cozy with the two cute creatures.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/16/Pokemon-gets-giant-Snorlax-and-Bewear-pillows-designed-by-a-sleep-therapist.jpg?width=1080&amp;quality=75&amp;format=auto"
     }
   ]
 }
