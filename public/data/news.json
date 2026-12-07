@@ -1,6 +1,16 @@
 {
-  "lastUpdated": "2026-12-07T11:02:43.991Z",
+  "lastUpdated": "2026-12-07T12:55:06.641Z",
   "articles": [
+    {
+      "id": "nintendoeverything-com-rayman-legends-retold-update-1-out-now-patch-notes-",
+      "title": "Rayman Legends Retold update 1 out now, patch notes",
+      "link": "https://nintendoeverything.com/rayman-legends-retold-update-1-out-now-patch-notes/",
+      "pubDate": "2026-12-07T11:55:01.000Z",
+      "snippet": "Ubisoft is starting distribution of title update 1 for Rayman Legends Retold. If you don’t see it on Nintendo Switch 2 yet, you should be able to download it soon. This is a massive patch, which…",
+      "source": "Nintendo",
+      "category": "games-anime",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Rayman-Legends-Retold-update-1.jpg"
+    },
     {
       "id": "nintendoeverything-com-nintendo-switch-online-adds-2026-holiday-icons-",
       "title": "Nintendo Switch Online adds 2026 holiday icons",
@@ -32,16 +42,6 @@
       "image": "https://nintendoeverything.com/wp-content/uploads/Switch-2-Switch-maintenance-1.jpg"
     },
     {
-      "id": "www-dexerto-com-pokemon-canceled-pokemon-anime-would-have-featured-ashs-father-a",
-      "title": "Canceled Pokemon anime would have featured Ash’s father and human-like Pokemon",
-      "link": "https://www.dexerto.com/pokemon/canceled-pokemon-anime-would-have-featured-ashs-father-and-human-like-pokemon-3434320/",
-      "pubDate": "2026-12-06T15:37:14.000Z",
-      "snippet": "Set before Ash’s first encounter with Pikachu, the anime would have followed his mother, Delia Ketchum, during her teenage years.",
-      "source": "Dexerto",
-      "category": "games-anime",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/06/pokemon-anime.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
       "id": "nintendoeverything-com-leak-reveals-details-about-cancelled-pokemon-lets-go-anim",
       "title": "Leak reveals details about cancelled Pokemon: Let’s Go anime",
       "link": "https://nintendoeverything.com/leak-reveals-details-about-cancelled-pokemon-lets-go-anime/",
@@ -52,454 +52,54 @@
       "image": "https://nintendoeverything.com/wp-content/uploads/Pokemon-Lets-Go-Pikachu-Eevee-anime-leak-1.jpg"
     },
     {
-      "id": "www-dexerto-com-pokemon-pokemon-gets-luxury-fashion-collection-featuring-500-pik",
-      "title": "Pokemon gets luxury fashion collection featuring $500 Pikachu heels",
-      "link": "https://www.dexerto.com/pokemon/pokemon-gets-luxury-fashion-collection-featuring-500-pikachu-heels-3434155/",
-      "pubDate": "2026-12-05T11:50:23.000Z",
-      "snippet": "The collaboration coincides with Pokemon’s 30th anniversary and features various clothes and accessories branded with mostly Gen 1 Pokemon.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/05/gcds-pokemon.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-grown-men-brawl-over-pokemon-cards-at-costco-while-custo",
-      "title": "Grown men brawl over Pokemon cards at Costco while customer sings anime theme song",
-      "link": "https://www.dexerto.com/pokemon/grown-men-brawl-over-pokemon-cards-at-costco-while-customer-sings-anime-theme-song-3433827/",
-      "pubDate": "2026-12-03T18:37:54.000Z",
-      "snippet": "A group of men went viral after a fight over Pokemon cards broke out at a Costco, with one customer singing the anime’s theme song.",
-      "source": "Dexerto",
+      "id": "games-official-1",
+      "title": "Pokemon Presents February 2026",
+      "link": "https://www.pokemon.com/us/pokemon-news/pokemon-present-february-2026",
+      "pubDate": "2026-02-27T09:00:00Z",
+      "snippet": "Tune in for exciting Pokemon news and announcements.",
+      "source": "Pokemon.com",
       "category": "games-anime",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/03/pokemon-card-costco-brawl-anime-theme.jpg?width=1080&amp;quality=75&amp;format=auto"
+      "image": "https://assets.pokemon.com/assets/cms2/img/pokemon-news/pokemon-present-header.jpg"
     },
     {
-      "id": "www-dexerto-com-pokemon-pokemon-tcg-pocket-legend-of-the-silver-ocean-cards-set-",
-      "title": "Pokemon TCG Pocket Legend of the Silver Ocean cards: Full set so far",
-      "link": "https://www.dexerto.com/pokemon/pokemon-tcg-pocket-legend-of-the-silver-ocean-cards-set-3433469/",
-      "pubDate": "2026-12-02T18:33:30.000Z",
-      "snippet": "Pokemon TCG Pocket’s Legend of the Silver Ocean expansion brings new cards to collect, with Lugia leading the C2 set. Here’s the full card list.",
-      "source": "Dexerto",
+      "id": "tcg-official-1",
+      "title": "Pokemon TCG: Paldean Fates Now Available",
+      "link": "https://www.pokemon.com/us/pokemon-news/pokemon-tcg-paldean-fates-now-available",
+      "pubDate": "2026-01-17T10:00:00Z",
+      "snippet": "The latest Pokemon TCG expansion featuring Shiny Pokemon is now available at retailers.",
+      "source": "Pokemon.com",
       "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/07/24/pokemon-tcg-pocket-new-expansion-legend-of-the-silver-ocean-set-december-15-2026-lugia.jpg?width=1080&amp;quality=75&amp;format=auto"
+      "image": "https://assets.pokemon.com/assets/cms2/img/pokemon-news/paldean-fates-header.jpg"
     },
     {
-      "id": "www-dexerto-com-pokemon-mystery-pokemon-on-a-school-coloring-sheet-sparks-winds-",
-      "title": "Mystery Pokemon on a school coloring sheet sparks Winds & Waves rumors, but it was AI",
-      "link": "https://www.dexerto.com/pokemon/mystery-pokemon-on-a-school-coloring-sheet-sparks-winds-waves-rumors-but-it-was-ai-3433112/",
-      "pubDate": "2026-12-01T17:24:48.000Z",
-      "snippet": "Pokemon fans hunting for a mystery creature found a matching coloring sheet with an extra arm on Pikachu and water shooting from Squirtle’s fingertip.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/01/mystery-pokemon-coloring-sheet.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-florida-man-arrested-after-stealing-50000-of-pokemon-car",
-      "title": "Florida man arrested after stealing $50,000 of Pokemon cards and victim tried buying them back",
-      "link": "https://www.dexerto.com/pokemon/florida-man-arrested-after-stealing-50000-of-pokemon-cards-and-victim-tried-buying-them-back-3432887/",
-      "pubDate": "2026-12-01T10:49:23.000Z",
-      "snippet": "A man from Florida has been arrested after allegedly stealing close to $50,000 worth of Pokemon cards, and he was only caught after the cards were nearly sold to the original victim.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/01/Florida-man-arrested-after-stealing-50000-of-Pokemon-cards-and-victim-tried-buying-them-back.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-anime-pokemon-manga-writer-reveals-he-also-wrote-christian-manga",
-      "title": "Pokemon manga writer reveals he also wrote Christian ‘Manga Bible’ series",
-      "link": "https://www.dexerto.com/anime/pokemon-manga-writer-reveals-he-also-wrote-christian-manga-bible-series-3431866/",
-      "pubDate": "2026-11-27T20:29:44.000Z",
-      "snippet": "Longtime Pokemon Adventures writer Hidenori Kusaka has revealed that he also worked on a manga adaptation of the Christian Bible.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/27/pokemon-manga-religious-author-bible.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-go-daydream-destinations-season-guide-dates-even",
-      "title": "Pokemon Go Daydream Destinations season guide: Dates, events, Raids & more",
-      "link": "https://www.dexerto.com/pokemon/pokemon-go-daydream-destinations-season-guide-dates-events-raids-more-3431574/",
-      "pubDate": "2026-11-26T21:22:58.000Z",
-      "snippet": "Pokemon Go’s Daydream Destinations season brings new Mega Evolutions, Max Battles, seasonal rewards, and the highly anticipated Go Tour: Alola event.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/26/pokemon-go-newest-latest-season-daydream-destinations-december-2026-march-2027.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-fans-disappointed-after-cryptic-countdown-reveal",
-      "title": "Pokemon fans disappointed after cryptic countdown reveals music video instead of Gen 10 news",
-      "link": "https://www.dexerto.com/pokemon/pokemon-fans-disappointed-after-cryptic-countdown-reveals-music-video-instead-of-gen-10-news-3430990/",
-      "pubDate": "2026-11-24T14:58:28.000Z",
-      "snippet": "Pokemon fans expected Gen 10 news from a cryptic 30th anniversary countdown, but it turned out to be leading to a music video.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/24/pokemon-music-video-30th.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-man-charged-after-allegedly-posing-as-walmart-delivery-d",
-      "title": "Man charged after allegedly posing as Walmart delivery driver to steal Pokemon cards",
-      "link": "https://www.dexerto.com/pokemon/man-charged-after-allegedly-posing-as-walmart-delivery-driver-to-steal-pokemon-cards-3430116/",
-      "pubDate": "2026-11-20T15:29:06.000Z",
-      "snippet": "A man accused of posing as a Walmart delivery driver faces a felony theft charge after police found 125 packages of Pokemon boosters in a Tesla.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/20/walmart-delivery-driver-thief.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-gen-10-leaker-admits-faking-rumors-reviving-hope",
-      "title": "Pokemon Gen 10 leaker admits faking rumors, reviving hopes for a new Eeveelution and voice acting",
-      "link": "https://www.dexerto.com/pokemon/pokemon-gen-10-leaker-admits-faking-rumors-reviving-hopes-for-a-new-eeveelution-and-voice-acting-3429462/",
-      "pubDate": "2026-11-18T16:26:37.000Z",
-      "snippet": "A Pokemon Gen 10 leaker admitted faking Winds & Waves rumors, renewing fans’ hopes for voice acting and Eevee’s first new evolution since Sylveon.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/18/pokemon-wind-and-waves-browt.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-go-leak-reveals-which-legendary-pokemon-would-li",
-      "title": "Pokemon GO leak reveals which Legendary Pokemon would live closest to you",
-      "link": "https://www.dexerto.com/pokemon/pokemon-go-leak-reveals-which-legendary-pokemon-would-live-closest-to-you-3429142/",
-      "pubDate": "2026-11-17T21:36:11.000Z",
-      "snippet": "A Pokemon GO leak pairs 53 Legendary Pokemon and Ultra Beasts with real places, from Mewtwo in Times Square to Kyurem in Antarctica.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/17/pokemon-go-legendary-real-world-locations.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-go-rewards-your-duolingo-lessons-with-a-chance-a",
-      "title": "Pokemon Go rewards your Duolingo lessons with a chance at Shiny Lucario",
-      "link": "https://www.dexerto.com/pokemon/pokemon-go-rewards-your-duolingo-lessons-with-a-chance-at-shiny-lucario-3428914/",
-      "pubDate": "2026-11-17T12:04:03.000Z",
-      "snippet": "Pokemon Go has teamed up with Duolingo for a crossover that lets players earn Pokemon encounters by completing language lessons, including a chance to catch Shiny Lucario.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/17/Pokemon-Go-teams-up-with-Duolingo-to-reward-players-for-learning-languages.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-fans-furious-after-lost-pokepark-ds-game-found-a",
-      "title": "Pokemon fans furious after lost PokePark DS game found after 20 years is sealed in PSA slab",
-      "link": "https://www.dexerto.com/pokemon/pokemon-fans-furious-after-lost-pokepark-ds-game-found-after-20-years-is-sealed-in-psa-slab-3428188/",
-      "pubDate": "2026-11-14T15:06:26.000Z",
-      "snippet": "Pokemon fans are furious after a playable copy of the 20-year-old lost PokePark DS game was sealed in a PSA slab instead of shared online.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/14/pokemon-fishing-game-psa-slab.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-fan-game-developer-says-claude-refused-to-help-a",
-      "title": "Pokemon fan game developer says Claude refused to help after spending thousands on project",
-      "link": "https://www.dexerto.com/pokemon/pokemon-fan-game-developer-says-claude-refused-to-help-after-spending-thousands-on-project-3428122/",
-      "pubDate": "2026-11-13T16:50:43.000Z",
-      "snippet": "A Pokemon fan game creator says Claude started refusing to help after they spent up to $2,000 a month and worked 10 to 14 hours daily.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/13/claude-rotom-pokemon-crackdown-ai-1.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-florida-woman-arrested-after-targeting-exs-pokemon-cards",
-      "title": "Florida woman arrested after targeting ex’s Pokemon cards because he wasn’t giving her attention",
-      "link": "https://www.dexerto.com/pokemon/florida-woman-arrested-after-targeting-exs-pokemon-cards-because-he-wasnt-giving-her-attention-3427169/",
-      "pubDate": "2026-11-10T19:31:41.000Z",
-      "snippet": "A Florida woman has been arrested after allegedly targeting her ex-boyfriend’s Pokemon card collection during an argument.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/10/florida-woman-pokemon-cards-ex.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-vgc-competitor-claims-he-was-wrongfully-suspende",
-      "title": "Pokemon VGC competitor claims he was wrongfully suspended after another player used his identity at Worlds",
-      "link": "https://www.dexerto.com/pokemon/pokemon-vgc-competitor-claims-he-was-wrongfully-suspended-after-another-player-used-his-identity-at-worlds-3427140/",
-      "pubDate": "2026-11-10T18:31:58.000Z",
-      "snippet": "A Pokemon VGC competitor says another player may have used his tournament identity at the 2026 World Championships.",
-      "source": "Dexerto",
-      "category": "vgc",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/10/pokemon-vgc-player-stolen-identity.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-go-battle-league-best-laic-cup-team-3427121-",
-      "title": "Pokemon Go Battle League – Best LAIC 2026 Cup team",
-      "link": "https://www.dexerto.com/pokemon/pokemon-go-battle-league-best-laic-cup-team-3427121/",
-      "pubDate": "2026-11-10T18:24:46.000Z",
-      "snippet": "Find the best Pokemon Go LAIC 2026 Cup team, including top PvP picks, ideal movesets, and strategies for the 1,500 CP Go Battle League format.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/10/pokemon-go-battle-league-latin-america-international-championships-2026-LAIC-cup-twilight-trails-season-november.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-collectors-fear-fake-psa-slabs-after-aliexpress-",
-      "title": "Pokemon collectors fear fake PSA slabs after AliExpress sells custom labels and cases for any card",
-      "link": "https://www.dexerto.com/pokemon/pokemon-collectors-fear-fake-psa-slabs-after-aliexpress-sells-custom-labels-and-cases-for-any-card-3427092/",
-      "pubDate": "2026-11-10T17:07:03.000Z",
-      "snippet": "Pokemon TCG collectors are warning that AliExpress sellers now offer customizable PSA-style labels and empty cases for around $4.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/10/pokemon-psa-slab-aliexpress-sales.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-gaming-free-browser-game-combines-pokemon-with-umamusume-style-t",
-      "title": "Free browser game combines Pokemon with Umamusume-style training and races",
-      "link": "https://www.dexerto.com/gaming/free-browser-game-combines-pokemon-with-umamusume-style-training-and-races-3426914/",
-      "pubDate": "2026-11-10T12:00:26.000Z",
-      "snippet": "A free Pokemon fan game has taken the training and racing of Umamusume and applied it to Pokemon, letting Trainers raise their favorite monsters and compete in races across Kanto.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/10/Free-browser-game-combines-Pokemon-with-Umamusume-style-training-and-races.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-winds-and-waves-reportedly-had-2026-launch-plann",
-      "title": "Pokemon Winds and Waves reportedly had 2026 launch planned before last-minute delay",
-      "link": "https://www.dexerto.com/pokemon/pokemon-winds-and-waves-reportedly-had-2026-launch-planned-before-last-minute-delay-3426027/",
-      "pubDate": "2026-11-09T11:43:36.000Z",
-      "snippet": "The delay has had substantial repercussions on the wider franchise, including the anime series, according to the leaker.",
-      "source": "Dexerto",
+      "id": "games-official-3",
+      "title": "Pokemon Scarlet and Violet DLC: The Indigo Disk",
+      "link": "https://www.pokemon.com/us/pokemon-news/pokemon-scarlet-violet-indigo-disk",
+      "pubDate": "2025-12-14T10:00:00Z",
+      "snippet": "Explore the Terarium and encounter legendary Pokemon.",
+      "source": "Pokemon.com",
       "category": "games-anime",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/08/26/pokemon-winds-and-waves.jpg?width=1080&amp;quality=75&amp;format=auto"
+      "image": "https://assets.pokemon.com/assets/cms2/img/pokemon-news/indigo-disk-header.jpg"
     },
     {
-      "id": "www-dexerto-com-pokemon-man-arrested-after-leaving-6-year-old-daughter-sleeping-",
-      "title": "Man arrested after leaving 6-year-old daughter sleeping in line for Pokemon cards",
-      "link": "https://www.dexerto.com/pokemon/man-arrested-after-leaving-6-year-old-daughter-sleeping-in-line-for-pokemon-cards-3425627/",
-      "pubDate": "2026-11-07T12:50:04.000Z",
-      "snippet": "Witnesses told officers that Dooley had given his daughter a pillow and blanket sometime after 1 am before leaving her alone in line.",
-      "source": "Dexerto",
+      "id": "tcg-official-2",
+      "title": "Pokemon TCG: Prismatic Evolutions Announced",
+      "link": "https://www.pokemon.com/us/pokemon-news/pokemon-tcg-prismatic-evolutions",
+      "pubDate": "2025-11-20T14:00:00Z",
+      "snippet": "A special expansion featuring Terastal Pokemon coming January 2025.",
+      "source": "Pokemon.com",
       "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/07/pokemon-card-2.jpg?width=1080&amp;quality=75&amp;format=auto"
+      "image": "https://assets.pokemon.com/assets/cms2/img/pokemon-news/prismatic-evolutions-header.jpg"
     },
     {
-      "id": "www-dexerto-com-pokemon-store-hires-overnight-guards-after-thieves-steal-50000-w",
-      "title": "Store hires overnight guards after thieves steal $50,000 worth of Pokemon cards",
-      "link": "https://www.dexerto.com/pokemon/store-hires-overnight-guards-after-thieves-steal-50000-worth-of-pokemon-cards-3425591/",
-      "pubDate": "2026-11-07T11:08:28.000Z",
-      "snippet": "A Tacoma card shop has hired overnight security guards after thieves used a pickup truck as a battering ram to steal around $50,000 in trading cards.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/07/Pokemon-Cards-Tacoma-Robbery.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-avery-the-poke-kids-dad-breaks-silence-after-death-with-",
-      "title": "Avery The Poke Kid’s dad breaks silence after death with plea to Pokemon Company",
-      "link": "https://www.dexerto.com/pokemon/avery-the-poke-kids-dad-breaks-silence-after-death-with-plea-to-pokemon-company-3425558/",
-      "pubDate": "2026-11-06T21:38:19.000Z",
-      "snippet": "Avery The Poke Kid’s father has thanked fans for their support and asked Pokemon to help preserve his son’s legacy.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/06/avery-the-pokekid.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-7-year-old-pokemon-fan-furious-that-magikarp-got-an-sir-",
-      "title": "7-year-old Pokemon fan furious that Magikarp got an SIR card before Gyarados",
-      "link": "https://www.dexerto.com/pokemon/7-year-old-pokemon-fan-furious-that-magikarp-got-an-sir-card-before-gyarados-3425417/",
-      "pubDate": "2026-11-06T15:12:45.000Z",
-      "snippet": "A seven-year-old’s furious Gyarados rant goes viral after he asks why Magikarp has a standout IR while its evolution still lacks an SIR.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/06/williams-world-pokemon-tcg-gyarados.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-center-is-selling-collectible-music-box-dioramas",
-      "title": "Pokemon Center is selling collectible music box dioramas and framed maps for all nine regions",
-      "link": "https://www.dexerto.com/pokemon/pokemon-center-is-selling-collectible-music-box-dioramas-and-maps-for-all-nine-regions-3425415/",
-      "pubDate": "2026-11-06T15:02:58.000Z",
-      "snippet": "Pokemon Center has revealed a new collection of framed maps, dioramas, and miniature landmarks celebrating all nine regions, from Kanto to Paldea.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/06/pokemon-music-box-dioramas.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-cards-can-now-be-delivered-in-15-minutes-with-ma",
-      "title": "Pokemon cards can now be delivered in 15 minutes with massive discounts on rare cards",
-      "link": "https://www.dexerto.com/pokemon/pokemon-cards-can-now-be-delivered-in-15-minutes-with-massive-discounts-on-rare-cards-3425137/",
-      "pubDate": "2026-11-05T14:54:22.000Z",
-      "snippet": "Gopuff is offering weekly Pokemon card drops that can be delivered to their doors in as little as 15 minutes, with some deals under market value.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/05/Charizardcard.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-illegal-gambling-ring-busted-after-using-pokemon-cards-a",
-      "title": "Illegal gambling ring busted after using Pokemon cards as payouts",
-      "link": "https://www.dexerto.com/pokemon/illegal-gambling-ring-busted-after-using-pokemon-cards-as-payouts-3425040/",
-      "pubDate": "2026-11-05T11:51:32.000Z",
-      "snippet": "Police in Texas have busted an alleged illegal gambling operation that was using Pokemon and sports trading cards to pay out winnings instead of cash.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/05/Illegal-gambling-ring-busted-after-using-Pokemon-cards-as-payouts.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-center-is-selling-customizable-keychains-so-fans",
-      "title": "Pokemon Center is selling customizable keychains so fans can show off their full team of six",
-      "link": "https://www.dexerto.com/pokemon/pokemon-center-is-selling-customizable-keychains-so-fans-can-show-off-their-full-team-of-six-3424424/",
-      "pubDate": "2026-11-03T15:32:53.000Z",
-      "snippet": "Pokémon Center is launching customizable “My Pokémon Party” keychains that let fans display their full team of six on the go.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/03/pokemon-team-keychain.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-collector-reveals-660000-dream-card-was-actually",
-      "title": "Pokemon collector reveals $660,000 “dream card” was actually fake",
-      "link": "https://www.dexerto.com/pokemon/pokemon-collector-reveals-660000-dream-card-was-actually-fake-3424266/",
-      "pubDate": "2026-11-03T11:03:14.000Z",
-      "snippet": "A Pokemon collector has revealed that they spent over $600,000 on their “dream card,” only to find out that it was actually a fake slab.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/03/Pokemon-collector-reveals-660000-22dream-card22-was-actually-fake.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-world-champion-selling-2022-championship-trophy-",
-      "title": "Pokemon World Champion selling 2022 championship trophy for $400,000",
-      "link": "https://www.dexerto.com/pokemon/pokemon-world-champion-selling-2022-championship-trophy-for-400000-3423697/",
-      "pubDate": "2026-11-01T16:20:08.000Z",
-      "snippet": "Junglebook described the trophy as being in pristine condition, claiming it had only been held by him during the 2022 awards ceremony.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/01/pokemon-trophy.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-fbi-investigates-thieves-using-stolen-credit-cards-to-bu",
-      "title": "FBI investigates thieves using stolen credit cards to buy rare Pokemon cards",
-      "link": "https://www.dexerto.com/pokemon/fbi-investigates-thieves-using-stolen-credit-cards-to-buy-rare-pokemon-cards-3423485/",
-      "pubDate": "2026-10-31T12:13:12.000Z",
-      "snippet": "The FBI has warned trading card shops after seven New Jersey stores were targeted by thieves using stolen credit cards to steal Pokemon cards.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/08/04/fbi-stock-photo.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-unveils-red-and-green-fender-guitars-with-specia",
-      "title": "Pokemon unveils Red and Green Fender guitars with special 8-bit sound feature",
-      "link": "https://www.dexerto.com/pokemon/pokemon-unveils-red-and-green-fender-guitars-with-special-8-bit-sound-feature-3423371/",
-      "pubDate": "2026-10-30T18:05:26.000Z",
-      "snippet": "Pokemon has announced a collaboration with guitar manufacturer Fender to celebrate the franchise’s 30th anniversary, introducing two electric guitars inspired by the original games.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/30/fenderpokemonguitars.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-food-mcdonalds-announces-pokemon-happy-meal-return-with-15-toys-",
-      "title": "McDonald’s announces Pokemon Happy Meal return with 15 toys and trading cards",
-      "link": "https://www.dexerto.com/food/mcdonalds-announces-pokemon-happy-meal-return-with-15-toys-and-trading-cards-3422744/",
-      "pubDate": "2026-10-29T15:00:40.000Z",
-      "snippet": "McDonald’s has officially revealed its next Pokemon Happy Meal collaboration, bringing a new collection of toys and trading cards to restaurants across the US.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/29/pokemonhappymeal.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-center-releases-miltank-kitchenware-with-everyth",
-      "title": "Pokemon Center releases Miltank kitchenware with everything except Moomoo Milk",
-      "link": "https://www.dexerto.com/pokemon/pokemon-center-releases-miltank-kitchenware-with-everything-except-moomoo-milk-3422574/",
-      "pubDate": "2026-10-28T19:37:46.000Z",
-      "snippet": "Pokemon Center has released a full Miltank-themed kitchen set inspired by Moomoo Milk, including a ceramic creamer, milk bottle set, and apron.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/28/moomoo-milk-pokemon-center.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-go-battle-league-best-mega-halloween-cup-great-l",
-      "title": "Pokemon Go Battle League – Best Mega Halloween Cup: Great League Edition team",
-      "link": "https://www.dexerto.com/pokemon/pokemon-go-battle-league-best-mega-halloween-cup-great-league-edition-team-3422295/",
-      "pubDate": "2026-10-27T21:53:12.000Z",
-      "snippet": "Discover the best Pokemon and teams for the Mega Halloween Cup: Great League Edition in Pokemon Go, including top PvP picks and rules.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/27/pokemon-go-battle-league-mega-halloween-cup-great-league-edition-twilight-trails-season-october-2026-best-team.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-30th-anniversary-mcdonalds-toys-and-cards-leak-a",
-      "title": "Pokemon 30th anniversary McDonald’s toys and cards leak ahead of launch",
-      "link": "https://www.dexerto.com/pokemon/pokemon-30th-anniversary-mcdonalds-toys-and-cards-leak-ahead-of-launch-3422218/",
-      "pubDate": "2026-10-27T16:12:41.000Z",
-      "snippet": "Images shared on social media reveal promotional materials for the crossover, including 15 Pokemon-themed toys and special packaging.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/09/28/pokemon-mcdonalds.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-fan-made-pokemon-basketball-game-is-basically-nba-2k-wit",
-      "title": "Fan-made Pokemon basketball game is basically NBA 2K with 291 Pokemon",
-      "link": "https://www.dexerto.com/pokemon/fan-made-pokemon-basketball-game-is-basically-nba-2k-with-291-pokemon-3422224/",
-      "pubDate": "2026-10-27T16:04:12.000Z",
-      "snippet": "Poke Jam turns 291 Pokemon into an arcade basketball game with draft, franchise, evolution and season simulation modes.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/27/poke-jam-pokemon-basketball.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-unite-shutting-down-after-5-years-3422073-",
-      "title": "Pokemon Unite shutting down after 5 years",
-      "link": "https://www.dexerto.com/pokemon/pokemon-unite-shutting-down-after-5-years-3422073/",
-      "pubDate": "2026-10-27T11:50:41.000Z",
-      "snippet": "The Pokemon Company confirmed the decision on October 27, announcing that service will end on March 23, 2027 for both Nintendo Switch and mobile.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2022/06/02/pokemon-unite-key-art-header.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-super-rare-pokemon-red-prototype-game-sells-for-100000-a",
-      "title": "Super rare Pokemon Red prototype game sells for $100,000 at auction",
-      "link": "https://www.dexerto.com/pokemon/super-rare-pokemon-red-prototype-game-sells-for-100000-at-auction-3421902/",
-      "pubDate": "2026-10-26T15:10:34.000Z",
-      "snippet": "The 1998 development cartridge attracted 20 bids at auction, ultimately selling for over four times its original listing price of $25,000.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/05/31/pokemon-red.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-entertainment-psa-confirms-fbi-investigating-1-million-pokemon-t",
-      "title": "PSA confirms FBI investigating $1 million Pokemon & trading card heist as full stolen list revealed",
-      "link": "https://www.dexerto.com/entertainment/psa-confirms-fbi-investigating-1-million-pokemon-trading-card-heist-as-full-stolen-list-revealed-3421519/",
-      "pubDate": "2026-10-24T13:28:48.000Z",
-      "snippet": "A new update on the PSA theft has revealed over 6,400 items were stolen and the FBI are now currently investigating the robbery.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/07/30/PSALogo.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-man-sells-sons-forgotten-pokemon-cards-for-2m-after-keep",
-      "title": "Man sells son’s forgotten Pokemon cards for $2M after keeping them in attic for 15 years",
-      "link": "https://www.dexerto.com/pokemon/man-sells-sons-forgotten-pokemon-cards-for-2m-after-keeping-them-in-attic-for-15-years-3421043/",
-      "pubDate": "2026-10-22T14:49:01.000Z",
-      "snippet": "A retired decorator in the UK has become a millionaire after selling a collection of Pokemon cards for nearly $2.1 million, having kept them in his attic for 15 years.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/22/PokemonRadiantCollection.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-umamusume-and-other-major-games-taken-offline-ov",
-      "title": "Pokemon, Umamusume and other major games taken offline over critical PHP vulnerability",
-      "link": "https://www.dexerto.com/pokemon/pokemon-umamusume-and-other-major-games-taken-offline-over-critical-php-vulnerability-3420823/",
-      "pubDate": "2026-10-21T15:32:39.000Z",
-      "snippet": "Pokemon titles and other major Japanese games have been taken offline for emergency maintenance due to critical PHP vulnerabilities.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/21/nintendo-pokemon-servers-down-php-security-threat.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-pokemon-tcg-pocket-dual-fusion-cards-set-3420587-",
-      "title": "All Pokemon TCG Pocket Dual Fusion cards: Full set & secret rares",
-      "link": "https://www.dexerto.com/pokemon/pokemon-tcg-pocket-dual-fusion-cards-set-3420587/",
-      "pubDate": "2026-10-20T23:33:54.000Z",
-      "snippet": "Pokemon TCG Pocket’s Dual Fusion expansion brings new Pokemon ex and cards to collect. Explore the full card list, featured Pokemon, and release details.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/07/24/pokemon-tcg-pocket-new-expansion-dual-fusion-set-c1-mega-mewtwo-x-pikachu-venusaur-charizard-blastoise-mega-dragonite-mega-greninja-mew.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-new-pokemon-donuts-turn-pikachu-diglett-and-slowpoke-int",
-      "title": "New Pokemon donuts turn Pikachu, Diglett, and Slowpoke into tasty snacks",
-      "link": "https://www.dexerto.com/pokemon/new-pokemon-donuts-turn-pikachu-diglett-and-slowpoke-into-tasty-snacks-3420400/",
-      "pubDate": "2026-10-20T13:17:49.000Z",
-      "snippet": "Following on from Krispy Kreme’s Pokemon collection, Mister Donut stores across Japan are now releasing their own sweet treats to celebrate the creature-collecting game’s 30th anniversary.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/20/New-Pokemon-donuts-turn-Pikachu-Diglett-Slowpoke-into-tasty-snacks.jpg?width=1080&amp;quality=75&amp;format=auto"
-    },
-    {
-      "id": "www-dexerto-com-pokemon-psa-responds-as-1-million-of-pokemon-trading-cards-stole",
-      "title": "PSA responds as $1 million of Pokemon & trading cards stolen in FedEx truck heist",
-      "link": "https://www.dexerto.com/pokemon/psa-responds-as-1-million-of-pokemon-trading-cards-stolen-in-fedex-truck-heist-3420380/",
-      "pubDate": "2026-10-20T12:41:13.000Z",
-      "snippet": "PSA’s parent company, Collectors, has responded after close to $1 million of Pokemon and sports cards were stolen from a FedEx truck in California.",
-      "source": "Dexerto",
-      "category": "tcg",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/18/fedex-ground-delivery-truck.jpg?width=1080&amp;quality=75&amp;format=auto"
+      "id": "games-official-2",
+      "title": "Pokemon Legends: Z-A Coming 2026",
+      "link": "https://www.pokemon.com/us/pokemon-news/pokemon-legends-z-a-announcement",
+      "pubDate": "2025-02-27T10:00:00Z",
+      "snippet": "The next Pokemon RPG set in the Kalos region announced.",
+      "source": "Pokemon.com",
+      "category": "games-anime",
+      "image": "https://assets.pokemon.com/assets/cms2/img/pokemon-news/legends-za-header.jpg"
     }
   ]
 }
