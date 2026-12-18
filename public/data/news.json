@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T07:46:53.788Z",
+  "lastUpdated": "2026-12-18T10:26:45.172Z",
   "articles": [
     {
       "id": "nintendoeverything-com-forgetax-set-for-release-on-nintendo-switch-",
@@ -70,16 +70,6 @@
       "source": "Nintendo",
       "category": "games-anime",
       "image": "https://nintendoeverything.com/wp-content/uploads/queens_domain.jpg"
-    },
-    {
-      "id": "nintendoeverything-com-village-in-the-shade-reveals-invasive-species-dlc-",
-      "title": "Village in the Shade reveals Invasive Species DLC",
-      "link": "https://nintendoeverything.com/village-in-the-shade-reveals-invasive-species-dlc/",
-      "pubDate": "2026-12-17T15:14:20.000Z",
-      "snippet": "More support is coming for Village in the Shade, as NIS America and Nippon Ichi Software pulled back the curtain on new Invasive Species DLC for the game. The new content heads to Nintendo Switch 2…",
-      "source": "Nintendo",
-      "category": "games-anime",
-      "image": "https://nintendoeverything.com/wp-content/uploads/Village-in-the-Shade-Invasive-Species-DLC.jpg"
     },
     {
       "id": "www-dexerto-com-pokemon-pokemon-go-player-gymnastics-practice-incident-3437240-",
@@ -500,6 +490,16 @@
       "source": "Dexerto",
       "category": "tcg",
       "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/27/poke-jam-pokemon-basketball.jpg?width=1080&amp;quality=75&amp;format=auto"
+    },
+    {
+      "id": "www-dexerto-com-pokemon-pokemon-unite-shutting-down-after-5-years-3422073-",
+      "title": "Pokemon Unite shutting down after 5 years",
+      "link": "https://www.dexerto.com/pokemon/pokemon-unite-shutting-down-after-5-years-3422073/",
+      "pubDate": "2026-10-27T11:50:41.000Z",
+      "snippet": "The Pokemon Company confirmed the decision on October 27, announcing that service will end on March 23, 2027 for both Nintendo Switch and mobile.",
+      "source": "Dexerto",
+      "category": "tcg",
+      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2022/06/02/pokemon-unite-key-art-header.jpg?width=1080&amp;quality=75&amp;format=auto"
     }
   ]
 }
