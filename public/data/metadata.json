@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2027-01-01T09:20:31.981Z",
+  "lastUpdated": "2027-01-01T12:22:05.755Z",
   "vgc": {
-    "lastUpdated": "2027-01-01T09:20:31.981Z",
+    "lastUpdated": "2027-01-01T12:22:05.755Z",
     "source": "smogon"
   },
   "tcg": {
-    "lastUpdated": "2027-01-01T09:20:31.981Z",
+    "lastUpdated": "2027-01-01T12:22:05.755Z",
     "source": "pokemontcg"
   },
   "news": {
-    "lastUpdated": "2027-01-01T09:20:31.981Z",
+    "lastUpdated": "2027-01-01T12:22:05.755Z",
     "source": "rss"
   }
 }
